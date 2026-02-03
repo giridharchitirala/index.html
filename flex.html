@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Elegant Jewellery</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #fafafa 0%, #f0f0f0 100%);
+      color: #333;
+    }
+
+    header {
+      padding: 80px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #c9a24d 0%, #f2d27a 50%, #c9a24d 100%);
+      color: #3b2f0b;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 52px;
+      margin: 0;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    header p {
+      font-size: 18px;
+      margin: 10px 0 0;
+      opacity: 0.9;
+    }
+
+    .navbar {
+      display: flex;
+      background-color: #3b2f0b;
+      justify-content: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .navbar a {
+      color: #f2d27a;
+      padding: 16px 24px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    .navbar a:hover {
+      background-color: #f2d27a;
+      color: #3b2f0b;
+      transform: translateY(-2px);
+    }
+
+    .navbar a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: 0;
+      height: 2px;
+      background: #f2d27a;
+      transition: width 0.3s ease, left 0.3s ease;
+    }
+
+    .navbar a:hover::after {
+      width: 100%;
+      left: 0;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .side {
+      flex: 30%;
+      background: linear-gradient(135deg, #fff6e5 0%, #f9f4e8 100%);
+      padding: 30px;
+      box-shadow: 2px 0 4px rgba(0,0,0,0.1);
+    }
+
+    .main {
+      flex: 70%;
+      background-color: white;
+      padding: 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 20px;
+    }
+
+    .product {
+      border: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      background: #fff;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+
+    .product img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .product h3 {
+      margin: 0 0 10px;
+      color: #3b2f0b;
+      font-size: 24px;
+    }
+
+    .product p {
+      margin: 0;
+      color: #666;
+      line-height: 1.5;
+    }
+
+    .side img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .side h2, .side h3 {
+      color: #3b2f0b;
+      margin-top: 20px;
+    }
+
+    .side p {
+      line-height: 1.6;
+    }
+
+    footer {
+      padding: 30px;
+      text-align: center;
+      background: linear-gradient(135deg, #3b2f0b 0%, #2a2418 100%);
+      color: #f2d27a;
+      margin-top: 20px;
+    }
+
+    @media screen and (max-width: 700px) {
+      .container, .navbar {
+        flex-direction: column;
+      }
+      .main {
+        grid-template-columns: 1fr;
+      }
+      header h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Elegant Jewellery</h1>
+    <p>Timeless Gold • Sparkling Diamonds • Pure Silver</p>
+  </header>
+
+  <div class="navbar">
+    <a href="#">Home</a>
+    <a href="#">Gold</a>
+    <a href="#">Diamond</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div class="container">
+
+    <div class="side">
+      <h2>About Us</h2>
+      <img src="/picsh/download.jpg" alt="Company Logo">
+
+      <p>We craft premium jewellery with purity, elegance, and trust.</p>
+
+      <h3>Why Choose Us</h3>
+      <p>✔ BIS Hallmarked Gold</p>
+      <p>✔ Certified Diamonds</p>
+      <p>✔ Best Price Guarantee</p>
+    </div>
+
+    <div class="main">
+      <h2>Featured Collection</h2>
+
+      <div class="product">
+        <h3>Gold Necklace</h3>
+        <img src="/picsh/download.jpg" alt="Gold Necklace">
+        <p>22K traditional handcrafted gold necklace.</p>
+      </div>
+
+      <div class="product">
+        <h3>Diamond Ring</h3>
+        <img src="/picsh/OPAC.jpg" alt="Diamond Ring">
+        <p>Elegant diamond ring perfect for special moments.</p>
+      </div>
+
+      <div class="product">
+        <h3>Silver Bangles</h3>
+        <img src="/picsh/download.webp" alt="Silver Bangles">
+        <p>Pure silver bangles with modern design.</p>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
